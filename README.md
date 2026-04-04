@@ -34,7 +34,7 @@ Easy to extend for advanced ML models
 
 Click below to watch the full working demonstration:
 
-[![Demo Video](https://youtu.be/KW0tC1DfVrc)]
+[![Demo Video](https://youtu.be/KW0tC1DfVrc)](https://youtu.be/KW0tC1DfVrc)
 
 ## Conclusion
 
