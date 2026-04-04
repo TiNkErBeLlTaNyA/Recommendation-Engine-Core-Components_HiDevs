@@ -30,6 +30,12 @@ Uses simple dictionary-based data
 Handles edge cases (empty inputs, missing users)
 Easy to extend for advanced ML models
 
+## 🎥 Demo Video
+
+Click below to watch the full working demonstration:
+
+[![Demo Video](https://youtu.be/KW0tC1DfVrc)]
+
 ## Conclusion
 
 This project demonstrates the fundamental workflow of a recommendation system and provides a strong foundation for building advanced AI-powered recommendation engines.
