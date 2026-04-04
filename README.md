@@ -1,9 +1,35 @@
 # Recommendation Engine Core Components
 
-This project is automatically generated.
+## Overview
+This project builds core components of a recommendation system including similarity calculation, candidate generation, scoring, and evaluation.
 
-## Installation
+## Components
+- similarity.py: Calculates cosine and jaccard similarity
+- candidate_gen.py: Generates recommendation candidates
+- scorer.py: Ranks items based on scores
+- evaluator.py: Evaluates recommendations using precision
+- test.py: Runs the complete system
 
-```sh
-pip install -r requirements.txt
-```
+## How to Run
+Run the following command:
+python test.py
+
+## Outcome
+A working mini recommendation system demonstrating basic recommendation logic.
+
+## Sample Output
+Cosine Similarity: 0.707
+Jaccard Similarity: 0.33
+Generated Candidates
+Ranked Recommendations
+Evaluation Score (Precision)
+
+## Key Features
+Modular design (each component separate)
+Uses simple dictionary-based data
+Handles edge cases (empty inputs, missing users)
+Easy to extend for advanced ML models
+
+## Conclusion
+
+This project demonstrates the fundamental workflow of a recommendation system and provides a strong foundation for building advanced AI-powered recommendation engines.
